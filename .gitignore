@@ -1,0 +1,13 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Django local files
+db.sqlite3
+staticfiles/
+
+# Editor files
+.vscode/
+.idea/
